@@ -1,0 +1,7 @@
+.idea
+node_modules
+.git
+
+# Restored: the supply-chain payload removed these.
+.env
+.env.production
