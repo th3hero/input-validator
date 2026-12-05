@@ -8,7 +8,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "test": "jest --config jest.config.cjs",
-    "build": "node init && rollup -c && cp index.d.ts dist/",
+    "build": "rollup -c && cp index.d.ts dist/",
     "prepublishOnly": "npm run build"
   },
   "files": [
